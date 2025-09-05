@@ -1,0 +1,25 @@
+﻿@model ErrorViewModel
+@{
+    ViewData["Title"] = "Error";
+}
+
+<h1 class="text-danger">Error.</h1>
+<h2 class="text-danger">Đã xảy ra lỗi khi xử lý yêu cầu của bạn.</h2>
+
+@if (Model.ShowRequestId)
+{
+    <p>
+        <strong>Request ID:</strong> <code>@Model.RequestId</code>
+    </p>
+}
+
+<h3>Development Mode</h3>
+<p>
+    Liên hệ <strong>Development</strong> sẽ hiển thị thông tin chi tiết hơn về lỗi xảy ra.
+</p>
+<p>
+    <strong>Nó có thể dẫn đến việc hiển thị thông tin nguy hiểm cho người dùng.</strong>
+    It can result in displaying sensitive information from exceptions to end users.
+   Hãy liên hệ  <strong>Development</strong> một cách nhanh nhất từ <strong>ASPNETCORE_ENVIRONMENT</strong> để kịp thời <strong>xử lí</strong>
+    và giải quyết
+</p>
